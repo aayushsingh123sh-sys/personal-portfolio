@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aayush Singh | Data Science & Engineering</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <canvas id="particleCanvas"></canvas>
+    <div class="blob"></div>
+    
+    <nav>
+        <div class="container nav-flex">
+            <div class="logo">Aayush<span>Singh</span></div>
+            <ul>
+                <li><a href="#experience">Leadership</a></li>
+                <li><a href="#toolkit">Toolkit</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero container">
+        <div class="hero-layout">
+            <div class="hero-text" data-aos="fade-right" data-aos-duration="1000">
+                <span class="badge"><i class="fas fa-terminal"></i> Ready for Data Challenges</span>
+                <h1>Engineering <span class="gradient-text">Insights</span> from Raw Data.</h1>
+                <p>Data Science student at TSDC and Assistant PR Head at CSI. I build automated systems that turn complex datasets into actionable logistics and market solutions.</p>
+                
+                <div class="social-links">
+                    <a href="https://github.com/aayushsingh123sh-sys" target="_blank"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com/aayushsingh123sh-sys" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://aayush-data-science.netlify.app" target="_blank" title="Old Portfolio"><i class="fas fa-history"></i></a>
+                </div>
+
+                <div class="btn-group">
+                    <a href="#projects" class="btn primary">Explore My Tech</a>
+                    <a href="assets/docs/resume.pdf" class="btn secondary" target="_blank">Download CV</a>
+                </div>
+            </div>
+            <div class="hero-image" data-aos="zoom-in" data-aos-duration="1200">
+                <img src="assets/images/profile.jpg" alt="Aayush Singh">
+            </div>
+        </div>
+    </header>
+
+    <section id="toolkit" class="container section">
+        <h2 class="title" data-aos="fade-up">Technical Toolkit</h2>
+        <div class="grid toolkit-grid">
+            <div class="glass-card tool" data-aos="flip-left" data-aos-delay="100">
+                <i class="fab fa-python"></i>
+                <h4>Python</h4>
+                <p>Pandas, NumPy, BeautifulSoup</p>
+            </div>
+            <div class="glass-card tool" data-aos="flip-left" data-aos-delay="200">
+                <i class="fas fa-database"></i>
+                <h4>SQL</h4>
+                <p>PostgreSQL, MySQL, ETL Logic</p>
+            </div>
+            <div class="glass-card tool" data-aos="flip-left" data-aos-delay="300">
+                <i class="fas fa-chart-line"></i>
+                <h4>Visualization</h4>
+                <p>Dash, Plotly, Matplotlib</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="container section">
+        <h2 class="title" data-aos="fade-up">Leadership & Context</h2>
+        <div class="glass-card highlight-card" data-aos="fade-up">
+            <div class="exp-header">
+                <h3>Assistant PR Head | CSI TSDC</h3>
+                <span class="org">Computer Society of India</span>
+            </div>
+            <p>Bridging the gap between technical execution and public outreach. I manage community engagement for tech events at Thakur Shyamnarayan Degree College.</p>
+        </div>
+    </section>
+
+    <section id="projects" class="container section">
+        <h2 class="title" data-aos="fade-up">Featured Engineering</h2>
+        <div class="grid">
+            <div class="glass-card project" data-aos="fade-up" data-aos-delay="100">
+                <div class="tag">Logic Optimization</div>
+                <h3>Green-Link Logistics</h3>
+                <p>Developed a route optimization algorithm in Python to minimize operational costs.</p>
+                <a href="https://github.com/aayushsingh123sh-sys/Green-Link-Logistics-Optimization" target="_blank" class="project-btn">View Logic <i class="fas fa-code-branch"></i></a>
+            </div>
+
+            <div class="glass-card project" data-aos="fade-up" data-aos-delay="200">
+                <div class="tag">Automation • SQL</div>
+                <h3>PricePulse System</h3>
+                <p>A web scraper that monitors book pricing trends and stores historical data in a SQL database.</p>
+                <div class="project-links-group">
+                    <a href="https://pricepulse-aayushp.onrender.com/" target="_blank" class="project-btn">Live Dash <i class="fas fa-bolt"></i></a>
+                </div>
+            </div>
+
+            <div class="glass-card project" data-aos="fade-up" data-aos-delay="300">
+                <div class="tag">API Integration</div>
+                <h3>Weather Intel</h3>
+                <p>A real-time weather tracking system utilizing REST APIs through a clean interface.</p>
+                <a href="https://github.com/aayushsingh123sh-sys/weather-dashboard" target="_blank" class="project-btn">Source Code <i class="fab fa-github"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="container section">
+        <h2 class="title" data-aos="fade-up">Start a Conversation</h2>
+        <div class="glass-card contact-form-container" data-aos="zoom-in">
+            <form action="https://api.web3forms.com/submit" method="POST">
+                <input type="hidden" name="access_key" value="e0e99111-118e-43f7-9b04-13f40769f0fb">
+                <div class="form-group"><input type="text" name="name" placeholder="Name" required></div>
+                <div class="form-group"><input type="email" name="email" placeholder="Email" required></div>
+                <div class="form-group"><textarea name="message" rows="4" placeholder="How can we collaborate?" required></textarea></div>
+                <button type="submit" class="btn primary full-width">Transmit Message</button>
+            </form>
+        </div>
+    </section>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
